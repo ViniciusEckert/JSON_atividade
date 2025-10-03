@@ -1,0 +1,122 @@
+[
+    {
+        "id": 1,
+        "nome": "Mano Menezes",
+        "descricao": "tecnico elenco principal",
+        "categoria": "tecnico",
+        "setor": 2,
+        "imagem": "../Imagem/mano.jpg"
+    },
+    {
+        "id": 2,
+        "nome": "Felipe Scolari",
+        "descricao": "coordenador técnico",
+        "categoria": "Gestão",
+        "setor": 3,
+        "imagem": "../Imagem/felipe.jpg"
+    },
+    {
+        "id": 3,
+        "nome": "Fernando Garcia",
+        "descricao": "tecnico elenco sub-17",
+        "categoria": "tecnico",
+        "setor": 2,
+        "imagem": "../Imagem/fernando.jpg"
+    },
+    {
+        "id": 4,
+        "nome": "Walter kanneman",
+        "descricao": "Zagueiro camisa 4",
+        "categoria": "Jogador",
+        "setor": 1,
+        "imagem": "../Imagem/kanneman.jpg"
+    },
+    {
+        "id": 5,
+        "nome": "Alberto Guerra",
+        "descricao": "Presidente do time",
+        "categoria": "Gestão",
+        "setor": 3,
+        "imagem": "../Imagem/guerra.jpg"
+    },
+    {
+        "id": 6,
+        "nome": "John Ledwidge",
+        "descricao": "responsavel pelo gramado da arena",
+        "categoria": "gestão da arena",
+        "setor": 3,
+        "imagem": "../Imagem/john.jpg"
+    },
+    {
+        "id": 7,
+        "nome": "Wagner Leonardo",
+        "descricao": "Zagueiro camisa 3",
+        "categoria": "Jogador",
+        "setor": 1,
+        "imagem": "../Imagem/wagner.jpg"
+    },
+    {
+        "id": 8,
+        "nome": "Thiago Volpi",
+        "descricao": "goleiro camisa 1",
+        "categoria": "Jogador",
+        "setor": 1,
+        "imagem": "../Imagem/volpi.jpg"
+    },
+    {
+        "id": 9,
+        "nome": "Fabiano Daitx",
+        "descricao": "Tecnico elenco sub-20",
+        "categoria": "tecnico",
+        "setor": 2,
+        "imagem": "../Imagem/fabiano.jpg"
+    },
+    {
+        "id": 10,
+        "nome": "Guto Peixoto",
+        "descricao": "Diretor de futebol",
+        "categoria": "Gestão",
+        "setor": 3,
+        "imagem": "../Imagem/guto.jpg"
+    },
+    {
+        "id": 11,
+        "nome": "Alexandre Rossato",
+        "descricao": "Vice-presidente",
+        "categoria": "Gestão",
+        "setor": 3,
+        "imagem": "../Imagem/alex.jpg"
+    },
+    {
+        "id": 12,
+        "nome": "Martin braithwaite",
+        "descricao": "Atacante camisa 22",
+        "categoria": "Jogador",
+        "setor": 1,
+        "imagem": "../Imagem/braith.jpg"
+    },
+    {
+        "id": 13,
+        "nome": "Arthur Henrique",
+        "descricao": "Meia camisa 29",
+        "categoria": "Jogador",
+        "setor": 1,
+        "imagem": "../Imagem/arthur.jpg"
+    },
+    {
+        "id": 14,
+        "nome": "Erick Noriega",
+        "descricao": "meia camisa 19",
+        "categoria": "Jogador",
+        "setor": 1,
+        "imagem": "../Imagem/erick.jpg"
+    },
+    {
+        "id": 15,
+        "nome": "Marlon Rodrigues",
+        "descricao": "lateral camisa 23",
+        "categoria": "Jogador",
+        "setor": 1,
+        "imagem": "../Imagem/marlon.jpg"
+    }
+]
